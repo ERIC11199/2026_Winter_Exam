@@ -1,0 +1,3 @@
+/home/eric/kaoheti/code/bulid/CMakeFiles/hello_class.dir
+/home/eric/kaoheti/code/bulid/CMakeFiles/edit_cache.dir
+/home/eric/kaoheti/code/bulid/CMakeFiles/rebuild_cache.dir
