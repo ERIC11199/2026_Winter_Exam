@@ -1,0 +1,5 @@
+build/CMakeFiles/
+*.exe
+*.out
+hello_cpp
+hello_class
